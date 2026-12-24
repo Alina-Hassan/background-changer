@@ -1,4 +1,5 @@
 let color=[" red ","yellow","blue","olive","purple","pink","gray"];
+let paratheme=[  "#FFFFFF"+   "#F8F9FA", "#E0E0E0",  "#FFD166", "#A8DADC", "#BDB2FF", "#FFADAD", "#CAFFBF"];
 
 
 let heading=document.getElementById("heading");
@@ -10,7 +11,7 @@ function changecolor(){
 }
 
 function changetext(){
-    let  multi=Math.floor(Math.random() * color.length)
-    heading.style.color=color[multi];
-    para.style.color=color[multi ]
+    let  themes=Math.floor(Math.random() * paratheme.length)
+    heading.style.color=color[themes];
+    para.style.color=color[themes]
 }
